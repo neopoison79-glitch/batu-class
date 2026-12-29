@@ -1,5 +1,5 @@
 /**
- * 바투 반편성 온라인 v2.82
+ * 바투 반편성 온라인 v2.83
  * Google Apps Script + Google Sheets, NO Firebase.
  * SETUP: run setupProject() once as school administrator in Apps Script editor.
  * ACCESS: project PINs, expiring server sessions and class write locks.
@@ -64,7 +64,7 @@ function sourceClasses_(){return sourceList180(config14_());}
 function targetClasses_(){return targetList180(config14_());}
 function title14_(){const c=config14_();return c.year+'학년도 '+c.grade+'학년';}
 function prevLabel14_(){const c=config14_();return c.grade>2?(c.grade-2)+'학년(반)':'이전 학년(해당 없음)';}
-const APP_VERSION181='2.82';
+const APP_VERSION181='2.83';
 /* v2.62 생년월일·주소·이전 반. 온라인 화면, 온라인 서버, 오프라인이 같은 규칙을 쓴다 */
 const ADDRESS_MAX62=200,BIRTH_HEAD62=['생년월일','생일','출생일','출생일자','생년월일자'],ADDRESS_HEAD62=['주소','집주소','도로명주소','현주소','거주지주소','거주지','주민등록주소'];
 function birth62(v){
