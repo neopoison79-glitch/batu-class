@@ -15,6 +15,8 @@
 | **자료 보관** | 사용하는 컴퓨터의 브라우저 | 설치한 사람의 구글 드라이브 |
 | **시작** | **[오프라인판 열기](https://neopoison79-glitch.github.io/batu-class/offline.html)** | **[온라인 설치 안내](https://neopoison79-glitch.github.io/batu-class/install.html)** |
 
+**[핵심사용안내서 보기](https://neopoison79-glitch.github.io/batu-class/guide.html)**
+
 처음이시면 **오프라인판**을 열고 [예시로 둘러보기]를 눌러 보세요. 가상 학생으로 자동 반편성까지 해 볼 수 있습니다.
 
 ## 할 수 있는 것
@@ -50,6 +52,7 @@
 | `offline.html` | 오프라인판 |
 | `install.html` | 온라인 설치 안내 (온라인 코드 포함) |
 | `online/` | 온라인판 코드 세 개 |
+| `guide.html` | 핵심사용안내서 |
 
 ## 사용 조건
 
@@ -57,4 +60,4 @@
 
 오프라인판에는 [lz-string](https://github.com/pieroxy/lz-string)과 [pako](https://github.com/nodeca/pako)가 들어 있으며, 둘 다 MIT 라이선스입니다.
 
-현재 버전 2.82 · Created by Neopoison
+현재 버전 2.83 · Created by Neopoison
